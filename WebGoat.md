@@ -1,5 +1,5 @@
 * Injection Flaws
-  * [[String SQL Injection|WebGoat_String_SQL_Injection]] 
+  * [[String SQL Injection|WebGoat String SQL Injection]] 
 
 # General
 ## Http Basics
