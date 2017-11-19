@@ -1,1 +1,1 @@
-* [WebGoat]
+* [[WebGoat]]
