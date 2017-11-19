@@ -1,3 +1,5 @@
+* AJAX Security
+  * [[JSON Injection|WebGoat JSON Injection]]
 * Injection Flaws
   * [[String SQL Injection|WebGoat String SQL Injection]] 
 
