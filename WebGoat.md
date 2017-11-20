@@ -1,3 +1,5 @@
+* General
+  * [[Http Basics|WebGoat Http Basics]]
 * AJAX Security
   * [[JSON Injection|WebGoat JSON Injection]]
 * Injection Flaws
