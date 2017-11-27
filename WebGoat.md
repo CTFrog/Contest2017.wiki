@@ -3,6 +3,7 @@
   * [[Bypass a Path Based Access Control Scheme|WebGoat Bypass a Path Based Access Control Scheme]]
 * AJAX Security
   * [[LAB: Client Side Filtering|WebGoat LAB: Client Side Filtering]]
+  * [[LAB: DOM-Based cross-site scripting|WebGoat LAB: DOM-Based cross-site scripting]]
   * [[JSON Injection|WebGoat JSON Injection]]
 * Injection Flaws
   * [[String SQL Injection|WebGoat String SQL Injection]] 
