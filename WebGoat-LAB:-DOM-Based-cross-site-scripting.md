@@ -10,7 +10,7 @@ IFRAMEタグを使用してJavaScriptアラートを作成します。
 
 ## Stage4
 のログインフォームを作成します。次のHTMLを入力してください。
-"Please enter your password:<BR><input type = "password" name="pass"/><button onClick="javascript:alert('I have your password: ' + pass.value);">Submit</button><BR><BR><BR><BR><BR><BR><BR><BR> <BR><BR><BR><BR><BR><BR><BR><BR>"
+`Please enter your password:<BR><input type = "password" name="pass"/><button onClick="javascript:alert('I have your password: ' + pass.value);">Submit</button><BR><BR><BR><BR><BR><BR><BR><BR> <BR><BR><BR><BR><BR><BR><BR><BR>"`
 
 ## Stage5
 サーバ側資材変更のため割愛します。
@@ -33,7 +33,7 @@ IFRAMEタグを使用してJavaScriptアラートを作成します。
 1. OK ⇒ Submit Solution をクリックしてください。
 
 ## Stage4
-1. Enter your name次のHTMLタグを入力してください。"Please enter your password:<BR><input type = "password" name="pass"/><button onClick="javascript:alert('I have your password: ' + pass.value);">Submit</button><BR><BR><BR><BR><BR><BR><BR><BR> <BR><BR><BR><BR><BR><BR><BR><BR>"
+1. Enter your name次のHTMLタグを入力してください。`Please enter your password:<BR><input type = "password" name="pass"/><button onClick="javascript:alert('I have your password: ' + pass.value);">Submit</button><BR><BR><BR><BR><BR><BR><BR><BR> <BR><BR><BR><BR><BR><BR><BR><BR>`
 1. 入力が終わるとJavaScriptアラートが表示されます。
 1. OK ⇒ Submit Solution をクリックしてください。
 
