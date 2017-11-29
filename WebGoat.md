@@ -6,5 +6,6 @@
   * [[LAB: DOM-Based cross-site scripting|WebGoat LAB: DOM-Based cross-site scripting]]
   * [[DOM Injection|WebGoat DOM Injection]]
   * [[JSON Injection|WebGoat JSON Injection]]
+  * [[Silent Transactions Attacks|WebGoat Silent Transactions Attacks]]
 * Injection Flaws
   * [[String SQL Injection|WebGoat String SQL Injection]] 
