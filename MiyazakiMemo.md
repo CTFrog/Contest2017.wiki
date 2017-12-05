@@ -24,7 +24,20 @@
     パケット全体を眺めてみるとSynフラグパケット(確立要求)であることが分かる。
   * 対話を見ると、複数回のやりとり(3way handshake)を行っていると思われるportが一部見られる。
   * 確立したセッションのRstパケットを含め4パケット通信しているportが解放済みport -> 80,443,800,839
-  * 22port(SSH)は～～～
+  * 22port(SSH)関連。BadTCPなので通信できていない（っぽい）。
+    * TCP ACKed unseen segment  
+      マニュアル翻訳：予想される次の承認番号が逆方向に設定され、現在の承認番号よりも小さい場合に設定します。  
+      
+    * TCP Dup ACK XX#N  
+      No.XXと同じAckナンバーのパケットがN回受信された場合に出力。  
+      次の場合、Serverから同じ要求が繰り返されClientからのパケットが不達になっているためBadTCPになる。
+
+      |Server|<->|Client(WireShark installed)|
+      |:-----|:-:|:-----|
+      |Ack#1000| -> |recieved|
+      |not recieved (何らかの理由により不達)| <- |seq#1000|
+      |Ack#1000 (SVからclientへ再送要求)| -> |recieved (同じAck受信済み)|
+
   * 正解確認 -> 3way handshakeの承認応答が出ていれば良いので、SynフラグとAckフラグが同時に立っているパケットを探せばOK。
 ### ksnctf
 * #8
