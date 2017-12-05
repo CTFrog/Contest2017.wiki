@@ -6,13 +6,5 @@ Wiresharkでの”Bad TCP”エラー <http://milestone-of-se.nesuke.com/knowhow
 
 
 
-
-
-
-
-
-
-
 # Wiki
-## Markdown記法一覧
-https://qiita.com/oreo/items/82183bfbaac69971917f
+Markdown記法一覧 <https://qiita.com/oreo/items/82183bfbaac69971917f>
