@@ -36,7 +36,7 @@
       |:-----|:-:|:-----|
       |Ack#1000| -> |recieved|
       |not recieved (何らかの理由により不達)| <- |seq#1000|
-      |Ack#1000 (SVからclientへ再送要求)| -> |recieved (同じAck受信済み)|
+      |Ack#1000 (seq#1000が届いていないので再送要求)| -> |recieved (同じAck受信済み)|
 
   * 正解確認 -> 3way handshakeの承認応答が出ていれば良いので、SynフラグとAckフラグが同時に立っているパケットを探せばOK。
 ### ksnctf
