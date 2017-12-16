@@ -48,6 +48,8 @@
 |URLlist                                                                                                  |CTF|
 |:--------------------------------------------------------------------------------------------------------|:-:|
 |[/etc/shadowについて勉強してみた](http://hitsumabushi-pc.blogspot.jp/2011/12/etcshadow.html)|ksnctf#14|
+|[/etc/passwdと/etc/shadowファイルについてのまとめ](http://www.server-memo.net/centos-settings/system/passwd_shadow.html)||
+|[]()||
 |[]()||
 |[]()||
 |[]()||
