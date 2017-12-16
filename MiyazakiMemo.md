@@ -64,9 +64,14 @@
 |[Python入門 - 演算子](http://www.tohoho-web.com/python/operators.html)|
 |[【Python入門】Print文での文字列の出力の仕方](http://programming-study.com/technology/python-print/)|
 |[Python文字列操作](https://qiita.com/tomotaka_ito/items/594ee1396cf982ba9887)|
-|[Pythonでファイルから一行ずつ読み込み](https://qiita.com/tortuepin/items/d74e5b75dde93d877e6b)|
+|[Pythonでファイルを一行ずつ読み込む](https://qiita.com/ymko/items/835083617e527c14521e)|
 |[CTFの自分用メモ（Python関連メモ）](https://qiita.com/naari/items/8f2f5e7d42c2126b6aa2)|
 |[Pythonでソルト付きでハッシュ計算をする方法](https://qiita.com/komeiy/items/2fe415852e58c76ab1f7)|
+|[Pythonで動的にゼロ埋めする方法](https://qiita.com/shirakiya/items/b1581b29869434d2a8ae)|
+|[Pythonで辞書の要素を追加・削除をする：del(), pop(), clear()](http://uxmilk.jp/8696)|
+|[キーの指定と値の取得](https://www.pythonweb.jp/tutorial/dictionary/index2.html)|
+|[]()|
+|[]()|
 |[]()|
 |[]()|
 |[]()|
