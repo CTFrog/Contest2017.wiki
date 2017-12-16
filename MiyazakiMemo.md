@@ -72,8 +72,8 @@
 |[キーの指定と値の取得](https://www.pythonweb.jp/tutorial/dictionary/index2.html)|
 |[Pythonで日本語(utf-8)のbase64エンコード・デコードを行う](https://qiita.com/yamamotok/items/07dee14fce5fae539660)|
 |[【Python】大文字・小文字・数字判定を行うメソッド](http://yy161sub.hatenablog.com/entry/2016/10/17/183741)|
-|[]()|
-|[]()|
+|[初めてのPython画像処理](https://qiita.com/uosansatox/items/4fa34e1d8d95d8783536)|
+|[numpyの使い方](https://qiita.com/jyori112/items/a15658d1dd17c421e1e2)|
 |[]()|
 |[]()|
 |[]()|
