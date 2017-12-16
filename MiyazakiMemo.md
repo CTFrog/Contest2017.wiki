@@ -70,7 +70,7 @@
 |[Pythonで動的にゼロ埋めする方法](https://qiita.com/shirakiya/items/b1581b29869434d2a8ae)|
 |[Pythonで辞書の要素を追加・削除をする：del(), pop(), clear()](http://uxmilk.jp/8696)|
 |[キーの指定と値の取得](https://www.pythonweb.jp/tutorial/dictionary/index2.html)|
-|[]()|
+|[Pythonで日本語(utf-8)のbase64エンコード・デコードを行う](https://qiita.com/yamamotok/items/07dee14fce5fae539660)|
 |[]()|
 |[]()|
 |[]()|
