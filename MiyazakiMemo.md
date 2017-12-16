@@ -8,37 +8,37 @@
     登場人物は誰か。使用されているポートはどこか。通信数が多い/少ないポートはあるか。
 
 ### 参考URL
-|URLlist                                                                                                  |
-|:--------------------------------------------------------------------------------------------------------|
-|[Wiresharkでの”Bad TCP”エラー](http://milestone-of-se.nesuke.com/knowhow/wireshark-tcp-error/)            |
-|[WireSharkのフィルター](http://sugarsugar.conf.jp/wireshark%E3%81%AE%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC)|
-|[basic認証の挙動](https://qiita.com/STomohiko/items/52c21904d1753e47315b)                                 |
-|[Digest認証の挙動](https://qiita.com/STomohiko/items/85fc2264c54832c11cbc)                                |
-|[]()|
+|URLlist                                                                                                |CTF|
+|:------------------------------------------------------------------------------------------------------|:-:|
+|[Wiresharkでの”Bad TCP”エラー](http://milestone-of-se.nesuke.com/knowhow/wireshark-tcp-error/)          |*|
+|[WireSharkのフィルター](http://sugarsugar.conf.jp/wireshark%E3%81%AE%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC)|*|
+|[basic認証の挙動](https://qiita.com/STomohiko/items/52c21904d1753e47315b)                               |ksnctf#8|
+|[Digest認証の挙動](https://qiita.com/STomohiko/items/85fc2264c54832c11cbc)                              |ksnctf#9|
+|[]()||
 ************************************************************************************************************************
 # Forensics
 ### 解析Memo
 * docxはzipにできる
 
 ### 参考URL
-|URLlist                                                                                                  |
-|:--------------------------------------------------------------------------------------------------------|
-|[Forensics入門](https://qiita.com/knqyf263/items/6ebf06e27be7c48aab2e)            |
-||
-||
-||
+|URLlist                                                                                                  |CTF|
+|:--------------------------------------------------------------------------------------------------------|:-:|
+|[Forensics入門](https://qiita.com/knqyf263/items/6ebf06e27be7c48aab2e)            |*|
+|||
+|||
+|||
 
 ************************************************************************************************************************
 # Web
 ### 解析Memo
 *
 ### 参考URL
-|URLlist                                                                                                  |
-|:--------------------------------------------------------------------------------------------------------|
-|[PHPで==の代わりにstrcmp関数を使うことによる問題点](http://d.hatena.ne.jp/hnw/20090123)|
-|[Unauthorized Access: Bypassing PHP strcmp()](http://danuxx.blogspot.jp/2013/03/unauthorized-access-bypassing-php-strcmp.html)|
-||
-||
+|URLlist                                                                                                  |CTF|
+|:--------------------------------------------------------------------------------------------------------|:-:|
+|[PHPで==の代わりにstrcmp関数を使うことによる問題点](http://d.hatena.ne.jp/hnw/20090123)|ksnctf#32|
+|[Unauthorized Access: Bypassing PHP strcmp()](http://danuxx.blogspot.jp/2013/03/unauthorized-access-bypassing-php-strcmp.html)|ksnctf#32|
+|[PHP 5.3 でネイティブ関数の引数型エラー時の返り値が変更になったけど大丈夫？](http://co3k.org/blog/33)|ksnctf#32|
+|||
 
 ************************************************************************************************************************
 # Wiki
