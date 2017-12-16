@@ -45,5 +45,7 @@
 [Markdown記法一覧](https://qiita.com/oreo/items/82183bfbaac69971917f)
 ************************************************************************************************************************
 # Python
-[学生のためのPython講座 - 基本を知ろう](http://python4study.9isnine.com/abc)
-[Pythonらしいコードの書き方](http://kesin.hatenablog.com/entry/2013/05/12/004541)
+|URLLinst|
+|:-------|
+|[学生のためのPython講座 - 基本を知ろう](http://python4study.9isnine.com/abc)|
+|[Pythonらしいコードの書き方](http://kesin.hatenablog.com/entry/2013/05/12/004541)|
