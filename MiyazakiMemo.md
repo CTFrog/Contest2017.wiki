@@ -49,3 +49,8 @@
 |:-------|
 |[学生のためのPython講座 - 基本を知ろう](http://python4study.9isnine.com/abc)|
 |[Pythonらしいコードの書き方](http://kesin.hatenablog.com/entry/2013/05/12/004541)|
+|[Python入門 - 演算子](http://www.tohoho-web.com/python/operators.html)|
+|[【Python入門】Print文での文字列の出力の仕方](http://programming-study.com/technology/python-print/)|
+|[Python文字列操作](https://qiita.com/tomotaka_ito/items/594ee1396cf982ba9887)|
+|[]()|
+
