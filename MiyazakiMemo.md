@@ -8,7 +8,7 @@
     登場人物は誰か。使用されているポートはどこか。通信数が多い/少ないポートはあるか。
 
 ### 参考URL
-|URLlist                                                                                                |CTF|
+|URL                                                                                                |CTF|
 |:------------------------------------------------------------------------------------------------------|:-:|
 |[Wiresharkでの”Bad TCP”エラー](http://milestone-of-se.nesuke.com/knowhow/wireshark-tcp-error/)          |*|
 |[WireSharkのフィルター](http://sugarsugar.conf.jp/wireshark%E3%81%AE%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC)|*|
@@ -21,7 +21,7 @@
 * docxはzipにできる
 
 ### 参考URL
-|URLlist                                                                                                  |CTF|
+|URL                                                                                                  |CTF|
 |:--------------------------------------------------------------------------------------------------------|:-:|
 |[Forensics入門](https://qiita.com/knqyf263/items/6ebf06e27be7c48aab2e)            |*|
 |||
@@ -33,7 +33,7 @@
 ### 解析Memo
 *
 ### 参考URL
-|URLlist                                                                                                  |CTF|
+|URL                                                                                                  |CTF|
 |:--------------------------------------------------------------------------------------------------------|:-:|
 |[PHPで==の代わりにstrcmp関数を使うことによる問題点](http://d.hatena.ne.jp/hnw/20090123)|ksnctf#32|
 |[Unauthorized Access: Bypassing PHP strcmp()](http://danuxx.blogspot.jp/2013/03/unauthorized-access-bypassing-php-strcmp.html)|ksnctf#32|
@@ -50,7 +50,7 @@
 ### 解析Memo
 *
 ### 参考URL
-|URLlist                                                                                                  |CTF|
+|URL                                                                                                  |CTF|
 |:--------------------------------------------------------------------------------------------------------|:-:|
 |[/etc/shadowについて勉強してみた](http://hitsumabushi-pc.blogspot.jp/2011/12/etcshadow.html)|ksnctf#14|
 |[/etc/passwdと/etc/shadowファイルについてのまとめ](http://www.server-memo.net/centos-settings/system/passwd_shadow.html)|ksnctf#14|
@@ -64,7 +64,7 @@
 ### 解析Memo
 * Permission denied の時はシンボリックリンクという手もあり。
 ### 参考URL
-|URLlist                                                                                                  |CTF|
+|URL                                                                                                  |CTF|
 |:--------------------------------------------------------------------------------------------------------|:-:|
 |[シンボリックリンクの作成と削除](https://qiita.com/colorrabbit/items/2e99304bd92201261c60)|ksnctf#13|
 |[ksnctf #13 Proverb](http://haneuma0628.hatenablog.jp/entry/2014/07/18/024652)|ksnctf#13|
