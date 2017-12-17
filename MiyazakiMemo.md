@@ -38,7 +38,7 @@
 |[PHPで==の代わりにstrcmp関数を使うことによる問題点](http://d.hatena.ne.jp/hnw/20090123)|ksnctf#32|
 |[Unauthorized Access: Bypassing PHP strcmp()](http://danuxx.blogspot.jp/2013/03/unauthorized-access-bypassing-php-strcmp.html)|ksnctf#32|
 |[PHP 5.3 でネイティブ関数の引数型エラー時の返り値が変更になったけど大丈夫？](http://co3k.org/blog/33)|ksnctf#32|
-|[セキュアPerlプログラミング open 文を使ったCGI プログラム](https://www.ipa.go.jp/security/awareness/vendor/programmingv1/a04_01.html)|ksnctg#26|
+|[セキュアPerlプログラミング open 文を使ったCGI プログラム](https://www.ipa.go.jp/security/awareness/vendor/programmingv1/a04_01.html)|ksnctf#26|
 |[]()||
 |[]()||
 |[]()||
