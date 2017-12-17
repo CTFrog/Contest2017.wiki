@@ -91,9 +91,9 @@
 |[Pythonで日本語(utf-8)のbase64エンコード・デコードを行う](https://qiita.com/yamamotok/items/07dee14fce5fae539660)|
 |[【Python】大文字・小文字・数字判定を行うメソッド](http://yy161sub.hatenablog.com/entry/2016/10/17/183741)|
 |[初めてのPython画像処理](https://qiita.com/uosansatox/items/4fa34e1d8d95d8783536)|
+|[PIL/Pillow チートシート](https://qiita.com/pashango2/items/145d858eff3c505c100a)|
 |[pythonで画像からQRコードを読み込む ※若干間違えているので注意](https://python-minutes.blogspot.jp/2017/06/pythonqr_28.html)|
 |[numpyの使い方](https://qiita.com/jyori112/items/a15658d1dd17c421e1e2)|
-|[]()|
 |[]()|
 
 ************************************************************************************************************************
