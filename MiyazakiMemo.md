@@ -75,31 +75,31 @@
 |[]()||
 ************************************************************************************************************************
 # Python
-|URLLinst|
-|:-------|
-|[学生のためのPython講座 - 基本を知ろう](http://python4study.9isnine.com/abc)|
-|[Pythonらしいコードの書き方](http://kesin.hatenablog.com/entry/2013/05/12/004541)|
-|[Python入門 - 演算子](http://www.tohoho-web.com/python/operators.html)|
-|[【Python入門】Print文での文字列の出力の仕方](http://programming-study.com/technology/python-print/)|
-|[Python文字列操作](https://qiita.com/tomotaka_ito/items/594ee1396cf982ba9887)|
-|[Pythonでファイルを一行ずつ読み込む](https://qiita.com/ymko/items/835083617e527c14521e)|
-|[CTFの自分用メモ（Python関連メモ）](https://qiita.com/naari/items/8f2f5e7d42c2126b6aa2)|
-|[Pythonでソルト付きでハッシュ計算をする方法](https://qiita.com/komeiy/items/2fe415852e58c76ab1f7)|
-|[Pythonで動的にゼロ埋めする方法](https://qiita.com/shirakiya/items/b1581b29869434d2a8ae)|
-|[Pythonで辞書の要素を追加・削除をする：del(), pop(), clear()](http://uxmilk.jp/8696)|
-|[キーの指定と値の取得](https://www.pythonweb.jp/tutorial/dictionary/index2.html)|
-|[Pythonで日本語(utf-8)のbase64エンコード・デコードを行う](https://qiita.com/yamamotok/items/07dee14fce5fae539660)|
-|[【Python】大文字・小文字・数字判定を行うメソッド](http://yy161sub.hatenablog.com/entry/2016/10/17/183741)|
-|[初めてのPython画像処理](https://qiita.com/uosansatox/items/4fa34e1d8d95d8783536)|
-|[PIL/Pillow チートシート](https://qiita.com/pashango2/items/145d858eff3c505c100a)|
-|[Python Imaging Libraryの使い方 ～The Image Module](http://d.hatena.ne.jp/white_wheels/20100311/p2)|
-|[pythonで画像からQRコードを読み込む ※若干間違えているので注意](https://python-minutes.blogspot.jp/2017/06/pythonqr_28.html)|
-|[numpyの使い方](https://qiita.com/jyori112/items/a15658d1dd17c421e1e2)|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
+|Category|URLLinst|
+|:------:|:-------|
+|基本|[学生のためのPython講座 - 基本を知ろう](http://python4study.9isnine.com/abc)|
+|基本|[Pythonらしいコードの書き方](http://kesin.hatenablog.com/entry/2013/05/12/004541)|
+|基本|[Python入門 - 演算子](http://www.tohoho-web.com/python/operators.html)|
+|文字列|[【Python入門】Print文での文字列の出力の仕方](http://programming-study.com/technology/python-print/)|
+|文字列|[Python文字列操作](https://qiita.com/tomotaka_ito/items/594ee1396cf982ba9887)|
+|文字列|[【Python】大文字・小文字・数字判定を行うメソッド](http://yy161sub.hatenablog.com/entry/2016/10/17/183741)|
+|文字列|[Pythonで動的にゼロ埋めする方法](https://qiita.com/shirakiya/items/b1581b29869434d2a8ae)|
+|ファイル|[Pythonでファイルを一行ずつ読み込む](https://qiita.com/ymko/items/835083617e527c14521e)|
+|配列|[Pythonで辞書の要素を追加・削除をする：del(), pop(), clear()](http://uxmilk.jp/8696)|
+|配列|[キーの指定と値の取得](https://www.pythonweb.jp/tutorial/dictionary/index2.html)|
+|配列|[numpyの使い方](https://qiita.com/jyori112/items/a15658d1dd17c421e1e2)|
+|ハッシュ|[Pythonでソルト付きでハッシュ計算をする方法](https://qiita.com/komeiy/items/2fe415852e58c76ab1f7)|
+|エンコード|[Pythonで日本語(utf-8)のbase64エンコード・デコードを行う](https://qiita.com/yamamotok/items/07dee14fce5fae539660)|
+|画像|[初めてのPython画像処理](https://qiita.com/uosansatox/items/4fa34e1d8d95d8783536)|
+|画像|[PIL/Pillow チートシート](https://qiita.com/pashango2/items/145d858eff3c505c100a)|
+|画像|[Python Imaging Libraryの使い方 ～The Image Module](http://d.hatena.ne.jp/white_wheels/20100311/p2)|
+|画像|[pythonで画像からQRコードを読み込む ※若干間違えているので注意](https://python-minutes.blogspot.jp/2017/06/pythonqr_28.html)|
+|CTF|[CTFの自分用メモ（Python関連メモ）](https://qiita.com/naari/items/8f2f5e7d42c2126b6aa2)|
+||[]()|
+||[]()|
+||[]()|
+||[]()|
+||[]()|
 
 ************************************************************************************************************************
 # Others
