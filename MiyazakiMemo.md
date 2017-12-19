@@ -40,7 +40,7 @@
 |[PHP 5.3 でネイティブ関数の引数型エラー時の返り値が変更になったけど大丈夫？](http://co3k.org/blog/33)|ksnctf#32|
 |[セキュアPerlプログラミング open 文を使ったCGI プログラム](https://www.ipa.go.jp/security/awareness/vendor/programmingv1/a04_01.html)|ksnctf#26|
 |[CGI版PHPにリモートからスクリプト実行を許す脆弱性(CVE-2012-1823)](https://blog.tokumaru.org/2012/05/php-cgi-remote-scripting-cve-2012-1823.html)|ksnctf#12|
-|[]()||
+|[かたはらいたし。ksnctf #12 Hypertext Preprocessor](http://tmsk8219.hatenablog.com/entry/2016/08/22/165340)|ksnctf#12|
 |[]()||
 |[]()||
 |[]()||
@@ -95,9 +95,9 @@
 |画像|[Python Imaging Libraryの使い方 ～The Image Module](http://d.hatena.ne.jp/white_wheels/20100311/p2)|
 |画像|[pythonで画像からQRコードを読み込む ※若干間違えているので注意](https://python-minutes.blogspot.jp/2017/06/pythonqr_28.html)|
 |CTF|[CTFの自分用メモ（Python関連メモ）](https://qiita.com/naari/items/8f2f5e7d42c2126b6aa2)|
-||[]()|
-||[]()|
-||[]()|
+|通信|[[Python] requestsモジュールを使って楽々HTTP(s)通信を行う](http://www.yoheim.net/blog.php?q=20170802)|
+|通信|[Python Requestsモジュールについて](https://qiita.com/hththt/items/14bfc2bf23192b020371)|
+|通信|[Requests の使い方 (Python Library)](https://qiita.com/sqrtxx/items/49beaa3795925e7de666)|
 ||[]()|
 ||[]()|
 
