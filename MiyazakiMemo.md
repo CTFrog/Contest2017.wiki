@@ -84,6 +84,7 @@
 |文字列|[Python文字列操作](https://qiita.com/tomotaka_ito/items/594ee1396cf982ba9887)|
 |文字列|[【Python】大文字・小文字・数字判定を行うメソッド](http://yy161sub.hatenablog.com/entry/2016/10/17/183741)|
 |文字列|[Pythonで動的にゼロ埋めする方法](https://qiita.com/shirakiya/items/b1581b29869434d2a8ae)|
+|文字コード|[訳：すべてのソフトウェアデベロッパーがUnicodeとキャラクタセットについて完全明確に知っていなければならない絶対最小限のこと（問答無用！）](https://www.supinf.co.jp/tech/2014/12/03/joel-unicode/)|
 |ファイル|[Pythonでファイルを一行ずつ読み込む](https://qiita.com/ymko/items/835083617e527c14521e)|
 |ファイル|[pythonでファイルをbase64エンコードする処理と、base64をデコードしてファイルに書き込む処理](http://y0m0r.hateblo.jp/entry/20140907/1410098105)|
 |ファイル|[Python (バイナリファイル入出力)](http://www.not-enough.org/abe/manual/api-aa09/fileio2.html)|
@@ -101,7 +102,6 @@
 |通信|[Requests の使い方 (Python Library)](https://qiita.com/sqrtxx/items/49beaa3795925e7de666)|
 |パッケージ|[Pythonパッケージをオフライン環境にインストールするTIPS](http://sheeplogh.hatenablog.com/entry/2015/08/15/015521)|
 |CTF|[CTFの自分用メモ（Python関連メモ）](https://qiita.com/naari/items/8f2f5e7d42c2126b6aa2)|
-||[]()|
 ||[]()|
 ||[]()|
 ||[]()|
