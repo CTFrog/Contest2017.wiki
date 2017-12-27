@@ -85,12 +85,13 @@
 |文字列|[【Python】大文字・小文字・数字判定を行うメソッド](http://yy161sub.hatenablog.com/entry/2016/10/17/183741)|
 |文字列|[Pythonで動的にゼロ埋めする方法](https://qiita.com/shirakiya/items/b1581b29869434d2a8ae)|
 |ファイル|[Pythonでファイルを一行ずつ読み込む](https://qiita.com/ymko/items/835083617e527c14521e)|
+|ファイル|[pythonでファイルをbase64エンコードする処理と、base64をデコードしてファイルに書き込む処理](http://y0m0r.hateblo.jp/entry/20140907/1410098105)|
+|ファイル|[Python (バイナリファイル入出力)](http://www.not-enough.org/abe/manual/api-aa09/fileio2.html)|
 |配列|[Pythonで辞書の要素を追加・削除をする：del(), pop(), clear()](http://uxmilk.jp/8696)|
 |配列|[キーの指定と値の取得](https://www.pythonweb.jp/tutorial/dictionary/index2.html)|
 |配列|[numpyの使い方](https://qiita.com/jyori112/items/a15658d1dd17c421e1e2)|
 |ハッシュ|[Pythonでソルト付きでハッシュ計算をする方法](https://qiita.com/komeiy/items/2fe415852e58c76ab1f7)|
 |エンコード|[Pythonで日本語(utf-8)のbase64エンコード・デコードを行う](https://qiita.com/yamamotok/items/07dee14fce5fae539660)|
-|画像|[pythonでファイルをbase64エンコードする処理と、base64をデコードしてファイルに書き込む処理](http://y0m0r.hateblo.jp/entry/20140907/1410098105)|
 |画像|[初めてのPython画像処理](https://qiita.com/uosansatox/items/4fa34e1d8d95d8783536)|
 |画像|[PIL/Pillow チートシート](https://qiita.com/pashango2/items/145d858eff3c505c100a)|
 |画像|[Python Imaging Libraryの使い方 ～The Image Module](http://d.hatena.ne.jp/white_wheels/20100311/p2)|
