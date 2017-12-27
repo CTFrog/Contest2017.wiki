@@ -99,6 +99,7 @@
 |通信|[[Python] requestsモジュールを使って楽々HTTP(s)通信を行う](http://www.yoheim.net/blog.php?q=20170802)|
 |通信|[Python Requestsモジュールについて](https://qiita.com/hththt/items/14bfc2bf23192b020371)|
 |通信|[Requests の使い方 (Python Library)](https://qiita.com/sqrtxx/items/49beaa3795925e7de666)|
+|パッケージ|[Pythonパッケージをオフライン環境にインストールするTIPS](http://sheeplogh.hatenablog.com/entry/2015/08/15/015521)|
 |CTF|[CTFの自分用メモ（Python関連メモ）](https://qiita.com/naari/items/8f2f5e7d42c2126b6aa2)|
 ||[]()|
 ||[]()|
