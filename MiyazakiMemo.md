@@ -41,7 +41,7 @@
 |[セキュアPerlプログラミング open 文を使ったCGI プログラム](https://www.ipa.go.jp/security/awareness/vendor/programmingv1/a04_01.html)|ksnctf#26|
 |[CGI版PHPにリモートからスクリプト実行を許す脆弱性(CVE-2012-1823)](https://blog.tokumaru.org/2012/05/php-cgi-remote-scripting-cve-2012-1823.html)|ksnctf#12|
 |[かたはらいたし。ksnctf #12 Hypertext Preprocessor](http://tmsk8219.hatenablog.com/entry/2016/08/22/165340)|ksnctf#12|
-|[]()||
+|[今更だけど、なんでeregがダメかっていうことを説明するよ。(PHP脆弱性)](http://www.ielove-group.jp/blog/56)||
 |[]()||
 |[]()||
 
