@@ -88,6 +88,7 @@
 |ファイル|[Pythonでファイルを一行ずつ読み込む](https://qiita.com/ymko/items/835083617e527c14521e)|
 |ファイル|[pythonでファイルをbase64エンコードする処理と、base64をデコードしてファイルに書き込む処理](http://y0m0r.hateblo.jp/entry/20140907/1410098105)|
 |ファイル|[Python (バイナリファイル入出力)](http://www.not-enough.org/abe/manual/api-aa09/fileio2.html)|
+|ファイル|[pythonでwithによるネストを防ぐ](http://minus9d.hatenablog.com/entry/2016/09/22/194316)|
 |配列|[Pythonで辞書の要素を追加・削除をする：del(), pop(), clear()](http://uxmilk.jp/8696)|
 |配列|[キーの指定と値の取得](https://www.pythonweb.jp/tutorial/dictionary/index2.html)|
 |配列|[numpyの使い方](https://qiita.com/jyori112/items/a15658d1dd17c421e1e2)|
