@@ -103,7 +103,7 @@
 |通信|[Python Requestsモジュールについて](https://qiita.com/hththt/items/14bfc2bf23192b020371)|
 |通信|[Requests の使い方 (Python Library)](https://qiita.com/sqrtxx/items/49beaa3795925e7de666)|
 |パッケージ|[Pythonパッケージをオフライン環境にインストールするTIPS](http://sheeplogh.hatenablog.com/entry/2015/08/15/015521)|
-||[]()|
+|データベース|[PythonのSQLiteで検索するとIncorrect number of bindings supplied. The current statement uses 1, 10 supplied.と表示される](https://techracho.bpsinc.jp/baba/2010_07_16/2130)|
 ||[]()|
 ||[]()|
 ||[]()|
