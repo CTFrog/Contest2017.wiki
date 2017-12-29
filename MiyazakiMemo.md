@@ -90,6 +90,7 @@
 |ファイル|[Python (バイナリファイル入出力)](http://www.not-enough.org/abe/manual/api-aa09/fileio2.html)|
 |ファイル|[pythonでwithによるネストを防ぐ](http://minus9d.hatenablog.com/entry/2016/09/22/194316)|
 |ファイル|[pythonでcsvファイルを整形したいが、一行間隔で空行を出力してしまいハマった話](http://helloworldryo.hatenablog.com/entry/2014/05/07/031628)|
+|ファイル|[WindowsでCP932(Shift-JIS)エンコード以外のファイルを開くのに苦労した話](https://qiita.com/Yuu94/items/9ffdfcb2c26d6b33792e)|
 |配列|[Pythonで辞書の要素を追加・削除をする：del(), pop(), clear()](http://uxmilk.jp/8696)|
 |配列|[キーの指定と値の取得](https://www.pythonweb.jp/tutorial/dictionary/index2.html)|
 |配列|[numpyの使い方](https://qiita.com/jyori112/items/a15658d1dd17c421e1e2)|
