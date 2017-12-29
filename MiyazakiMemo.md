@@ -89,6 +89,7 @@
 |ファイル|[pythonでファイルをbase64エンコードする処理と、base64をデコードしてファイルに書き込む処理](http://y0m0r.hateblo.jp/entry/20140907/1410098105)|
 |ファイル|[Python (バイナリファイル入出力)](http://www.not-enough.org/abe/manual/api-aa09/fileio2.html)|
 |ファイル|[pythonでwithによるネストを防ぐ](http://minus9d.hatenablog.com/entry/2016/09/22/194316)|
+|ファイル|[pythonでcsvファイルを整形したいが、一行間隔で空行を出力してしまいハマった話](http://helloworldryo.hatenablog.com/entry/2014/05/07/031628)|
 |配列|[Pythonで辞書の要素を追加・削除をする：del(), pop(), clear()](http://uxmilk.jp/8696)|
 |配列|[キーの指定と値の取得](https://www.pythonweb.jp/tutorial/dictionary/index2.html)|
 |配列|[numpyの使い方](https://qiita.com/jyori112/items/a15658d1dd17c421e1e2)|
@@ -102,6 +103,11 @@
 |通信|[Python Requestsモジュールについて](https://qiita.com/hththt/items/14bfc2bf23192b020371)|
 |通信|[Requests の使い方 (Python Library)](https://qiita.com/sqrtxx/items/49beaa3795925e7de666)|
 |パッケージ|[Pythonパッケージをオフライン環境にインストールするTIPS](http://sheeplogh.hatenablog.com/entry/2015/08/15/015521)|
+||[]()|
+||[]()|
+||[]()|
+||[]()|
+||[]()|
 |CTF|[CTFの自分用メモ（Python関連メモ）](https://qiita.com/naari/items/8f2f5e7d42c2126b6aa2)|
 ||[]()|
 ||[]()|
