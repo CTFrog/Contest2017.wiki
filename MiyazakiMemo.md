@@ -113,8 +113,8 @@
 ||[]()|
 ||[]()|
 ||[]()|
-||[]()|
 |環境|[MacにAnacondaでPythonの開発環境を構築してみる](http://no-title.com/programming/anaconda)|
+|環境|[Pythonインタプリタ内で日本語入力が使えない件](http://d.hatena.ne.jp/ameotokopg/20170114/1484395035)|
 |環境|[Qiitaのストックも確認]()|
 ||[]()|
 
