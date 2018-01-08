@@ -93,7 +93,8 @@
 |ファイル|[WindowsでCP932(Shift-JIS)エンコード以外のファイルを開くのに苦労した話](https://qiita.com/Yuu94/items/9ffdfcb2c26d6b33792e)|
 |配列|[Pythonで辞書の要素を追加・削除をする：del(), pop(), clear()](http://uxmilk.jp/8696)|
 |配列|[キーの指定と値の取得](https://www.pythonweb.jp/tutorial/dictionary/index2.html)|
-|配列|[numpyの使い方](https://qiita.com/jyori112/items/a15658d1dd17c421e1e2)|
+|行列|[numpyの使い方](https://qiita.com/jyori112/items/a15658d1dd17c421e1e2)|
+|行列|[python で等高線を描くなら meshgrid して contour](http://ailaby.com/contour/)|
 |ハッシュ|[Pythonでソルト付きでハッシュ計算をする方法](https://qiita.com/komeiy/items/2fe415852e58c76ab1f7)|
 |エンコード|[Pythonで日本語(utf-8)のbase64エンコード・デコードを行う](https://qiita.com/yamamotok/items/07dee14fce5fae539660)|
 |画像|[初めてのPython画像処理](https://qiita.com/uosansatox/items/4fa34e1d8d95d8783536)|
