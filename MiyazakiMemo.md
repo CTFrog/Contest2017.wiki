@@ -101,6 +101,7 @@
 |画像|[PIL/Pillow チートシート](https://qiita.com/pashango2/items/145d858eff3c505c100a)|
 |画像|[Python Imaging Libraryの使い方 ～The Image Module](http://d.hatena.ne.jp/white_wheels/20100311/p2)|
 |画像|[pythonで画像からQRコードを読み込む ※若干間違えているので注意](https://python-minutes.blogspot.jp/2017/06/pythonqr_28.html)|
+|画像|[Python 3.5 対応画像処理ライブラリ Pillow (PIL) の使い方](https://librabuch.jp/blog/2013/05/python_pillow_pil/)|
 |通信|[[Python] requestsモジュールを使って楽々HTTP(s)通信を行う](http://www.yoheim.net/blog.php?q=20170802)|
 |通信|[Python Requestsモジュールについて](https://qiita.com/hththt/items/14bfc2bf23192b020371)|
 |通信|[Requests の使い方 (Python Library)](https://qiita.com/sqrtxx/items/49beaa3795925e7de666)|
